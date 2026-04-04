@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
-  <!-- ✅ MELHORIA: Meta tags de SEO e Open Graph -->
+
   <title>Jovens Cultivadores – Cultivando o futuro juntos</title>
   <meta name="description" content="Projeto de horta comunitária que une jovens, famílias e professores em torno da agricultura urbana desde 2018. Conheça nossas ações, hortas e como participar.">
   <meta name="keywords" content="horta comunitária, agricultura urbana, sustentabilidade, jovens cultivadores, voluntariado">
@@ -39,7 +40,7 @@
       --bg: #121212;
     }
 
-    /* ✅ MELHORIA: Foco visível para acessibilidade de teclado */
+
     :focus-visible {
       outline: 3px solid var(--accent);
       outline-offset: 3px;
@@ -67,7 +68,7 @@
       cursor: pointer;
     }
 
-    /* ✅ MELHORIA: Menu hambúrguer para mobile */
+
     nav {
       background-color: var(--primary);
       position: sticky;
@@ -112,7 +113,7 @@
     }
     nav a:hover { background: var(--accent); transform: scale(1.05); }
 
-    /* ✅ MELHORIA: Skip link para leitores de tela */
+
     .skip-link {
       position: absolute;
       top: -999px;
@@ -152,7 +153,7 @@
     }
     .card:hover { transform: translateY(-6px); box-shadow: 0 8px 18px rgba(0,0,0,0.14); }
 
-    /* ✅ MELHORIA: Imagens com lazy loading e tamanho fixo para evitar CLS */
+
     .card img {
       width: 100%;
       border-radius: 8px;
@@ -195,7 +196,7 @@
       box-sizing: border-box;
     }
 
-    /* ✅ MELHORIA: Feedback visual nos campos de formulário */
+
     form input:invalid:not(:placeholder-shown),
     form textarea:invalid:not(:placeholder-shown),
     form select:invalid:not(:placeholder-shown) {
@@ -230,7 +231,7 @@
     .partner-logo { height: 70px; margin: 0.6rem; filter: grayscale(100%); transition: filter 0.25s; }
     .partner-logo:hover { filter: grayscale(0%); }
 
-    /* ✅ MELHORIA: Contraste corrigido no card destacado (branco sobre verde escuro) */
+
     .highlighted-card {
       background-color: var(--primary);
       color: #ffffff;
@@ -243,7 +244,7 @@
       color: #e8f5e9;
     }
 
-    /* ✅ MELHORIA: Toast de feedback para formulários */
+
     #toast {
       position: fixed;
       bottom: 2rem;
@@ -261,7 +262,7 @@
     }
     #toast.show { transform: translateX(-50%) translateY(0); }
 
-    /* ✅ MELHORIA: Botão "voltar ao topo" */
+
     #back-to-top {
       position: fixed;
       bottom: 2rem;
@@ -283,7 +284,7 @@
     #back-to-top.visible { opacity: 1; pointer-events: auto; }
     #back-to-top:hover { transform: translateY(-3px); }
 
-    /* ✅ MELHORIA: Endereços das hortas com link para Maps */
+
     .horta-card address { font-style: normal; }
     .horta-card a.maps-link {
       display: inline-block;
@@ -311,17 +312,17 @@
 </head>
 <body>
 
-  <!-- ✅ MELHORIA: Skip link para acessibilidade -->
+
   <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
 
   <header>
-    <!-- ✅ MELHORIA: role="banner" semântico já implícito no header, adicionado aria-label -->
+
     <h1>Jovens Cultivadores</h1>
     <p>Cultivando o futuro juntos</p>
     <button id="darkModeToggle" aria-label="Alternar modo escuro">🌙 Modo Escuro</button>
   </header>
 
-  <!-- ✅ MELHORIA: nav com aria-label e menu hambúrguer mobile -->
+
   <nav aria-label="Menu principal">
     <div class="nav-inner">
       <button id="menu-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Abrir menu">☰</button>
@@ -343,14 +344,14 @@
     </div>
   </nav>
 
-  <!-- ✅ MELHORIA: hero com role="region" e aria-label -->
+
   <section class="hero" role="region" aria-label="Chamada principal">
     <h2>Um projeto para transformar vidas</h2>
     <p>Com a força da comunidade, cultivamos alimentos e esperança.</p>
     <a href="#contato" class="btn">Participe</a>
   </section>
 
-  <!-- ✅ MELHORIA: main element para semântica e acessibilidade -->
+
   <main id="main-content">
     <div class="container">
 
@@ -366,7 +367,7 @@
         <h2 id="acoes-titulo">Nossas Ações</h2>
         <div class="card-container">
           <div class="card">
-            <!-- ✅ MELHORIA: loading="lazy" em todas as imagens abaixo do fold -->
+
             <img src="https://i.ibb.co/B2FnTyhW/CUIDADO-COM-AS-PLANTAS.jpg"
                  alt="Estudante cuidando das plantas na horta comunitária"
                  loading="lazy" width="400" height="180">
@@ -392,7 +393,7 @@
 
       <section id="galeria" class="section" aria-labelledby="galeria-titulo">
         <h2 id="galeria-titulo">Galeria</h2>
-        <!-- ✅ MELHORIA: role="list" + aria-label na galeria -->
+
         <div class="gallery" role="list" aria-label="Galeria de fotos do projeto">
           <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=75"
                alt="Voluntários plantando juntos na horta comunitária"
@@ -440,7 +441,7 @@
       <section id="depoimentos" class="section" aria-labelledby="depoimentos-titulo">
         <h2 id="depoimentos-titulo">Depoimentos</h2>
         <div class="card-container">
-          <!-- ✅ MELHORIA: blockquote semântico para citações -->
+
           <div class="card">
             <blockquote>
               <p>"Participar da horta mudou minha visão sobre sustentabilidade."</p>
@@ -592,8 +593,8 @@
       <!-- ✅ MELHORIA: Formulários com integração via Formspree, labels explícitas e validação -->
       <section id="voluntario" class="section" aria-labelledby="voluntario-titulo">
         <h2 id="voluntario-titulo">Seja Voluntário</h2>
-        <form id="form-voluntario" action="https://formspree.io/f/SEU_ID_AQUI" method="POST" novalidate>
-          <!-- ✅ Substitua SEU_ID_AQUI pelo seu ID do Formspree (formspree.io é gratuito) -->
+        <form id="form-voluntario" action="https://formspree.io/f/maqllnzz" method="POST" novalidate>
+
           <label for="vol-nome">Nome completo *</label>
           <input type="text" id="vol-nome" name="nome" placeholder="Seu nome completo" required autocomplete="name">
 
@@ -608,7 +609,7 @@
             <option value="distribuicao">Distribuição</option>
           </select>
 
-          <!-- ✅ MELHORIA: campo honeypot anti-spam oculto -->
+
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
           <button type="submit" class="btn">Quero Ajudar</button>
@@ -618,8 +619,8 @@
 
       <section id="contato" class="section" aria-labelledby="contato-titulo">
         <h2 id="contato-titulo">Entre em Contato</h2>
-        <form id="form-contato" action="https://formspree.io/f/SEU_ID_AQUI" method="POST" novalidate>
-          <!-- ✅ Substitua SEU_ID_AQUI pelo seu ID do Formspree -->
+        <form id="form-contato" action="https://formspree.io/f/xdappegg" method="POST" novalidate>
+
           <label for="ct-nome">Seu nome *</label>
           <input type="text" id="ct-nome" name="nome" placeholder="Seu nome" required autocomplete="name">
 
